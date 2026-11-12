@@ -7,8 +7,10 @@ Concluí o meu ensino médio na Etec Abdias do Nascimento no curso técnico
 em análise e desenvolvimento de sistemas. Atualmente concluí o ensino
 superior na Impacta Tecnologia no curso tecnólogo em Banco de Dados e realizei meu
 estágio na empresa multinacional de papel e celulose Suzano S/A
-em análise de dados para adquirir experiencia profissional.
-
+em análise de dados para adquirir experiencia profissional. Atualmente iniciei 
+na Takeda Farmacêutica onde venho aprendendo mais sobre dados, inteligência artificial,
+Bussines Intelligence, construção do dashboard de análise do acompanhamento do pipeline de
+moleculas e LCM´s, além de consulta de dados no SAP, SAP Ariba, APEX e Malbeck
 
 ### 📊 Minhas Estatísticas GitHub
 
