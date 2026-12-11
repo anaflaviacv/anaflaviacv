@@ -1,6 +1,6 @@
 ## 👩🏻‍💻 Olá, eu sou a Ana Flávia Covre 
 
-**`FullStack Developer`**<br>
+**`Data Analyst`**<br>
 
 Me chamo Ana Flávia Covre, tenho 21 anos e sou natural de São Paulo - SP.
 Concluí o meu ensino médio na Etec Abdias do Nascimento no curso técnico
